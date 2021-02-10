@@ -1,13 +1,13 @@
-theHarvester:
+### theHarvester:
 
 theHarvester -h for help
 theHarvester -d DOMAIN -l HOWMANYRESULTS -b WHATSITESTOUSE
 
-dnsrecon:
+### dnsrecon:
 
 dnsrecon -d DOMAIN -z(Zone Transer/Walking)
 
-metagoofil:
+### metagoofil:
 
 sudo metagoofil -h
 
