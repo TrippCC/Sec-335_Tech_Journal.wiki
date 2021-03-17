@@ -1,3 +1,5 @@
+In the web browser of kali go to https://127.0.0.1:8834
+
 log in to Nessus on kali (user: student pass:335Champ!)
 
 Go to Policies - New - Advanced Scan
